@@ -1,0 +1,330 @@
+{
+  "main": {
+    "id": "942867a6de7d7f55",
+    "type": "split",
+    "children": [
+      {
+        "id": "a250e17bca42ab6b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2196772264ae4b1d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Website.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Website"
+            }
+          },
+          {
+            "id": "88263faaf40c5155",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Pasted image 20260127171201.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20260127171201"
+            }
+          },
+          {
+            "id": "9dc6684deee15e26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cloud Developing.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Cloud Developing"
+            }
+          },
+          {
+            "id": "4f7628b375966aa8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "internship tips.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "internship tips"
+            }
+          },
+          {
+            "id": "6bb3ab5a8a710e2f",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "ef8ecc41fad5ee22",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sysadmin Challenge 1.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Sysadmin Challenge 1"
+            }
+          },
+          {
+            "id": "bafba74903a64dc4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "important sysadmin stuff.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "important sysadmin stuff"
+            }
+          },
+          {
+            "id": "37d8f3ac2b77e23e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "launchpad azura cast.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "launchpad azura cast"
+            }
+          },
+          {
+            "id": "fb591af89e6c2164",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "ee03bced3a900eab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "big o notation tutorial.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "big o notation tutorial"
+            }
+          }
+        ],
+        "currentTab": 9
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "fa98c63a18dd7de0",
+    "type": "split",
+    "children": [
+      {
+        "id": "df9ab71accc12bdd",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "01067142021c6e64",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ab1ed28ced1c75df",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "2e3d5373ce406d44",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "right": {
+    "id": "76efd8498404a419",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef69f4938ab743dc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4562f553e5f391e6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Untitled 5.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Untitled 5"
+            }
+          },
+          {
+            "id": "1d4ed02523104d84",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "hackathon.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from hackathon"
+            }
+          },
+          {
+            "id": "1b1b9e0f04263554",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3e6e6161fe9fc8de",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "hackathon.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of hackathon"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "ee03bced3a900eab",
+  "lastOpenFiles": [
+    "big o notation tutorial.md",
+    "launchpad azura cast.md",
+    "Sysadmin Challenge 1.md",
+    "important sysadmin stuff.md",
+    "HCD APP REWORK.md",
+    "Cloud Developing.md",
+    "internship tips.md",
+    "sysadmin challenges.md",
+    "sysadminstuff.md",
+    "Pasted image 20260216213711.png",
+    "hackathon.md",
+    "Website.md",
+    "Pasted image 20260127171201.png",
+    "Pasted image 20260127170949.png",
+    "Pasted image 20260109235035.png",
+    "Pasted image 20260109234927.png",
+    "Pasted image 20260109222217.png",
+    "dcp assignment.md",
+    "Dublin Zoo.md",
+    "Email Peer Mentor.md",
+    "emotion detector.md",
+    "obsidian plugin.md",
+    "Juno puzzle versions.md",
+    "Reading Sensor Data - Week 3.md",
+    "applied SWE.md",
+    "juno quotes.md",
+    "Pasted image 20260211110929.png",
+    "requirements engineering 2.md",
+    "week 3.md",
+    "Tutorial Week 3.md",
+    "perception and memory.md",
+    "Introduction.md",
+    "TUS Side Quest.md",
+    "Pasted image 20260210174133.png",
+    "Pasted image 20260210173802.png",
+    "Pasted image 20260209111021.png",
+    "Untitled"
+  ]
+}
